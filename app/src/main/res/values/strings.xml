@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NFCCredentials</string>
+    <string name="nfc_na">NFC not available on this device</string>
+    <string name="nfc_ok">NFC ready</string>
+    <string name="nfc_turnon">Please turn on NFC</string>
+    <string name="nfc_on_write">NFC written!</string>
+
+
+</resources>
